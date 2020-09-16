@@ -1,3 +1,3 @@
-#**Welcome to the MightyMagicRPG wiki!**
+# Welcome to Mighty Magic RPG!
 
 This game is an RPG based on the likes of Fire Emblem, League of Legends, and Trials of Mana. It is completely text based and only made by two people! It was super fun to make, and I hope you enjoy playing. There, naturally, might be some bugs, but we're constantly on the watch, so go ahead and tell us about 'em! Your character goes through a bunch of challenges, with branching paths and dialogue selections. The UI isn't prefect, because we made it text-based, but we definitely tried out best!
